@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 2 Node/Express API</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+
+      .card {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 12px;
+        padding: 2.5rem;
+        max-width: 600px;
+        width: 100%;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+        color: #38bdf8;
+        margin-bottom: 0.5rem;
+      }
+      p.subtitle {
+        color: #94a3b8;
+        margin-bottom: 2rem;
+        font-size: 0.95rem;
+      }
+      h2 {
+        font-size: 1rem;
+        color: #7dd3fc;
+        margin: 1.5rem 0 0.75rem;
+        text-transform: uppercase;
+      }
+
+      .endpoint {
+        background: #0f172a;
+        border: 1px solid #1e3a5f;
+        border-radius: 8px;
+        padding: 0.85rem 1rem;
+        margin-bottom: 0.6rem;
+        font-family: monospace;
+        font-size: 0.9rem;
+      }
+
+      .method {
+        display: inline-block;
+        padding: 0.15rem 0.5rem;
+        border-radius: 4px;
+        font-weight: 700;
+        font-size: 0.75rem;
+        margin-right: 0.5rem;
+      }
+
+      .get {
+        background: #064e3b;
+        color: #34d399;
+      }
+      .post {
+        background: #1e3a5f;
+        color: #38bdf8;
+      }
+
+      .note {
+        margin-top: 2rem;
+        padding: 0.85rem 1rem;
+        background: #1a2a1a;
+        border-left: 4px solid #22c55e;
+        border-radius: 4px;
+        font-size: 0.85rem;
+        color: #86efac;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>🚀 My Week 2 API!</h1>
+      <p class="subtitle">
+        Node.js + Express — Built for the Week 2 Assignment
+      </p>
+
+      <h2>Available Endpoints</h2>
+
+      <div class="endpoint">
+        <span class="method get">GET</span>/
+        <span style="color: #94a3b8">— This page (static HTML)</span>
+      </div>
+
+      <div class="endpoint">
+        <span class="method get">GET</span>/api
+        <span style="color: #94a3b8">— Returns "My Week 2 API!"</span>
+      </div>
+
+      <div class="endpoint">
+        <span class="method post">POST</span>/user
+        <span style="color: #94a3b8"
+          >— Body: { name, email } → "Hello, [name]!"</span
+        >
+      </div>
+
+      <div class="endpoint">
+        <span class="method get">GET</span>/user/:id
+        <span style="color: #94a3b8">— Returns "User [id] profile"</span>
+      </div>
+
+      <div class="note">
+        ✅ Features: JSON parsing · .env PORT · Custom logger middleware · 400
+        error handling
+      </div>
+    </div>
+  </body>
+</html>
